@@ -17,25 +17,27 @@ export const TECH_ICONS: Record<string, string> = {
   'OAuth2 Proxy': '/oauth2-proxy.svg',
   Keycloak: '/keycloak.svg',
   Redis: '/redis.svg',
+  'Redis Streams': '/redis.svg',
+  BullMQ: '/bullmq.svg',
 };
 
 export const APPS: AppProject[] = [
   {
-    id: 'multi-tenant-blogging',
-    title: 'Multi-Tenant Blogging',
+    id: 'multi-tenant-publishing-platform',
+    title: 'Multi-Tenant Publishing Platform',
     url: 'https://blog.suryasathi.com',
-    description: 'A multi-tenant blogging platform supporting rich-text editing backed by Cloudflare for object caching, OAuth2 Proxy with Keycloak for authentication, and a transactional-outbox pattern for reliability.',
+    description: 'A multi-tenant blogging platform with publication-scoped RBAC and rich-text editing, backed by OAuth2 Proxy with Keycloak for auth, transactional outbox pattern for reliable event delivery and BullMQ for worker job management.',
     techStack: [
       'Next.js',
       'NestJS',
-      'Postgres',
-      'Kafka',
       'NodeJS',
+      'Postgres',
       'S3',
-      'Cloudflare',
+      'Redis Streams',
+      'BullMQ',
       'OAuth2 Proxy',
       'Keycloak',
-      'Redis',
+      'Cloudflare'
     ],
   },
   {
